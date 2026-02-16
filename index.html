@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Optional: Adjust image height for consistency if needed */
+        .product-item img {
+            max-height: 150px; /* Example height, adjust as needed */
+            object-fit: contain; /* Ensures image aspect ratio is maintained */
+        }
+        /* Hide elements if JS is not loaded yet to prevent flash of content */
+        .product-item[style*="display: none"] {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Home</h1>
+
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="products.html">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link disabled" aria-disabled="true"></a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                
+                 <input class="form-control me-2" type="search" placeholder="Search car parts..." aria-label="Search" id="searchInput">
+                <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+    
+
+<div class="container text-center py-4 bg-dark text-white border border-light rounded-lg shadow-lg">
+  <h2 class="mb-4 display-4 fw-bold">We Offer:</h2>
+  <div class="row gx-4 justify-content-center">
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Engine" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Engine</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Tires" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Tires</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Brakes" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Brakes</p>
+      </div>
+    </div>
+  </div>
+  <div class="row gx-4 mt-4 justify-content-center">
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Battery" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Battery</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Headlights" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Headlights</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Exhaust" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Exhaust System</p>
+      </div>
+    </div>
+  </div>
+  <div class="row gx-4 mt-4 justify-content-center">
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Steering" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Radiator</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Suspension" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Suspension</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="border rounded p-3 h-100 d-flex flex-column justify-content-between bg-light text-dark">
+        <img src="https://via.placeholder.com/150?text=Transmission" alt="" class="img-fluid mx-auto d-block">
+        <p class="mt-2">Spark Plugs</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script>
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            let filter = this.value.toLowerCase();
+            let products = document.querySelectorAll('.product-item'); // Selects the column div containing each product
+
+            products.forEach(product => {
+                // Ensure product-title class is on the correct element (the <p> tag here)
+                let titleElement = product.querySelector('.product-title');
+                if (titleElement) { // Check if the title element exists
+                    let title = titleElement.textContent.toLowerCase();
+                    product.style.display = title.includes(filter) ? 'block' : 'none';
+                } else {
+                    // Optional: Handle products without a title if necessary, e.g., hide them
+                    product.style.display = 'none';
+                }
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+</body>
+</html>
